@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-23 12:00">
+  <shop>
+    <name>Сан Саныч Стиралкин</name>
+    <company>Крылов Александр Александрович</company>
+    <url>https://san-sanych-stiralkin.clients.site/</url>
+
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+
+    <categories>
+      <category id="1">Исполнитель</category>
+      <category id="12" parentId="1">Ремонт и установка техники</category>
+      <category id="114" parentId="12">Стиральные машины</category>
+    </categories>
+
+    <sets>
+      <set id="s1">
+        <name>Экстренный слив без аварийного шланга</name>
+        <url>ЗАМЕНИТЬ_НА_URL_СТРАНИЦЫ_СЕТА_1</url>
+      </set>
+      <set id="s2">
+        <name>Экстренный слив при наличии аварийного шланга</name>
+        <url>ЗАМЕНИТЬ_НА_URL_СТРАНИЦЫ_СЕТА_2</url>
+      </set>
+      <set id="s3">
+        <name>Ремонт или герметизация патрубка</name>
+        <url>ЗАМЕНИТЬ_НА_URL_СТРАНИЦЫ_СЕТА_3</url>
+      </set>
+      <set id="s4">
+        <name>Замена стекла люка</name>
+        <url>ЗАМЕНИТЬ_НА_URL_СТРАНИЦЫ_СЕТА_4</url>
+      </set>
+      <set id="s5">
+        <name>Замена таходатчика двигателя</name>
+        <url>ЗАМЕНИТЬ_НА_URL_СТРАНИЦЫ_СЕТА_5</url>
+      </set>
+      <set id="s6">
+        <name>Замена щёток двигателя</name>
+        <url>ЗАМЕНИТЬ_НА_URL_СТРАНИЦЫ_СЕТА_6</url>
+      </set>
+      <set id="s7">
+        <name>Замена датчика уровня воды</name>
+        <url>ЗАМЕНИТЬ_НА_URL_СТРАНИЦЫ_СЕТА_7</url>
+      </set>
+      <set id="s8">
+        <name>Замена сливного шланга</name>
+        <url>ЗАМЕНИТЬ_НА_URL_СТРАНИЦЫ_СЕТА_8</url>
+      </set>
+      <set id="s9">
+        <name>Замена помпы</name>
+        <url>ЗАМЕНИТЬ_НА_URL_СТРАНИЦЫ_СЕТА_9</url>
+      </set>
+      <set id="s10">
+        <name>Замена температурного датчика</name>
+        <url>ЗАМЕНИТЬ_НА_URL_СТРАНИЦЫ_СЕТА_10</url>
+      </set>
+      <set id="s11">
+        <name>Замена ТЭНа</name>
+        <url>ЗАМЕНИТЬ_НА_URL_СТРАНИЦЫ_СЕТА_11</url>
+      </set>
+      <set id="s12">
+        <name>Замена устройства блокировки люка</name>
+        <url>ЗАМЕНИТЬ_НА_URL_СТРАНИЦЫ_СЕТА_12</url>
+      </set>
+      <set id="s13">
+        <name>Замена амортизатора</name>
+        <url>ЗАМЕНИТЬ_НА_URL_СТРАНИЦЫ_СЕТА_13</url>
+      </set>
+      <set id="s14">
+        <name>Замена аквастопа</name>
+        <url>ЗАМЕНИТЬ_НА_URL_СТРАНИЦЫ_СЕТА_14</url>
+      </set>
+    </sets>
+
+    <offers>
+      <offer id="1" available="true">
+        <name>Сан Саныч Стиралкин</name>
+        <url>ЗАМЕНИТЬ_НА_УНИКАЛЬНЫЙ_URL_ПРЕДЛОЖЕНИЯ_1</url>
+        <price>2000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>114</categoryId>
+        <set-ids>s1</set-ids>
+        <picture>ЗАМЕНИТЬ_НА_ССЫЛКУ_НА_ФОТО_1</picture>
+        <description>Ремонт стиральных машин: экстренный слив без аварийного шланга.</description>
+        <param name="Рейтинг">4.6</param>
+        <param name="Число отзывов">11</param>
+        <param name="Годы опыта">0</param>
+        <param name="Регион">Москва и Московская область</param>
+        <param name="Конверсия">0</param>
+        <param name="Ссылка на телефон">ЗАМЕНИТЬ_НА_ССЫЛКУ_НА_ТЕЛЕФОН</param>
+        <param name="Исполнитель проверен">false</param>
+        <param name="Организация">true</param>
+        <param name="Выполняется удаленно">false</param>
+        <param name="Выполняется по адресу исполнителя">false</param>
+        <param name="Выполняется по адресу заказчика">true</param>
+        <param name="Бригада">false</param>
+      </offer>
+
+      <offer id="2" available="true">
+        <name>Сан Саныч Стиралкин</name>
+        <url>ЗАМЕНИТЬ_НА_УНИКАЛЬНЫЙ_URL_ПРЕДЛОЖЕНИЯ_2</url>
+        <price>1500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>114</categoryId>
+        <set-ids>s2</set-ids>
+        <picture>ЗАМЕНИТЬ_НА_ССЫЛКУ_НА_ФОТО_2</picture>
+        <description>Ремонт стиральных машин: экстренный слив при наличии аварийного шланга.</description>
+        <param name="Рейтинг">4.6</param>
+        <param name="Число отзывов">11</param>
+        <param name="Годы опыта">0</param>
+        <param name="Регион">Москва и Московская область</param>
+        <param name="Конверсия">0</param>
+        <param name="Ссылка на телефон">ЗАМЕНИТЬ_НА_ССЫЛКУ_НА_ТЕЛЕФОН</param>
+        <param name="Исполнитель проверен">false</param>
+        <param name="Организация">true</param>
+        <param name="Выполняется удаленно">false</param>
+        <param name="Выполняется по адресу исполнителя">false</param>
+        <param name="Выполняется по адресу заказчика">true</param>
+        <param name="Бригада">false</param>
+      </offer>
+
+      <offer id="3" available="true">
+        <name>Сан Саныч Стиралкин</name>
+        <url>ЗАМЕНИТЬ_НА_УНИКАЛЬНЫЙ_URL_ПРЕДЛОЖЕНИЯ_3</url>
+        <price>720</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>114</categoryId>
+        <set-ids>s3</set-ids>
+        <picture>ЗАМЕНИТЬ_НА_ССЫЛКУ_НА_ФОТО_3</picture>
+        <description>Ремонт или герметизация патрубка стиральной машины.</description>
+        <param name="Рейтинг">4.6</param>
+        <param name="Число отзывов">11</param>
+        <param name="Годы опыта">0</param>
+        <param name="Регион">Москва и Московская область</param>
+        <param name="Конверсия">0</param>
+        <param name="Ссылка на телефон">ЗАМЕНИТЬ_НА_ССЫЛКУ_НА_ТЕЛЕФОН</param>
+        <param name="Исполнитель проверен">false</param>
+        <param name="Организация">true</param>
+        <param name="Выполняется удаленно">false</param>
+        <param name="Выполняется по адресу исполнителя">false</param>
+        <param name="Выполняется по адресу заказчика">true</param>
+        <param name="Бригада">false</param>
+      </offer>
+
+      <offer id="4" available="true">
+        <name>Сан Саныч Стиралкин</name>
+        <url>ЗАМЕНИТЬ_НА_УНИКАЛЬНЫЙ_URL_ПРЕДЛОЖЕНИЯ_4</url>
+        <price>1300</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>114</categoryId>
+        <set-ids>s4</set-ids>
+        <picture>ЗАМЕНИТЬ_НА_ССЫЛКУ_НА_ФОТО_4</picture>
+        <description>Замена стекла люка стиральной машины.</description>
+        <param name="Рейтинг">4.6</param>
+        <param name="Число отзывов">11</param>
+        <param name="Годы опыта">0</param>
+        <param name="Регион">Москва и Московская область</param>
+        <param name="Конверсия">0</param>
+        <param name="Ссылка на телефон">ЗАМЕНИТЬ_НА_ССЫЛКУ_НА_ТЕЛЕФОН</param>
+        <param name="Исполнитель проверен">false</param>
+        <param name="Организация">true</param>
+        <param name="Выполняется удаленно">false</param>
+        <param name="Выполняется по адресу исполнителя">false</param>
+        <param name="Выполняется по адресу заказчика">true</param>
+        <param name="Бригада">false</param>
+      </offer>
+
+      <offer id="5" available="true">
+        <name>Сан Саныч Стиралкин</name>
+        <url>ЗАМЕНИТЬ_НА_УНИКАЛЬНЫЙ_URL_ПРЕДЛОЖЕНИЯ_5</url>
+        <price>610</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>114</categoryId>
+        <set-ids>s5</set-ids>
+        <picture>ЗАМЕНИТЬ_НА_ССЫЛКУ_НА_ФОТО_5</picture>
+        <description>Замена таходатчика двигателя стиральной машины.</description>
+        <param name="Рейтинг">4.6</param>
+        <param name="Число отзывов">11</param>
+        <param name="Годы опыта">0</param>
+        <param name="Регион">Москва и Московская область</param>
+        <param name="Конверсия">0</param>
+        <param name="Ссылка на телефон">ЗАМЕНИТЬ_НА_ССЫЛКУ_НА_ТЕЛЕФОН</param>
+        <param name="Исполнитель проверен">false</param>
+        <param name="Организация">true</param>
+        <param name="Выполняется удаленно">false</param>
+        <param name="Выполняется по адресу исполнителя">false</param>
+        <param name="Выполняется по адресу заказчика">true</param>
+        <param name="Бригада">false</param>
+      </offer>
+
+      <offer id="6" available="true">
+        <name>Сан Саныч Стиралкин</name>
+        <url>ЗАМЕНИТЬ_НА_УНИКАЛЬНЫЙ_URL_ПРЕДЛОЖЕНИЯ_6</url>
+        <price>610</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>114</categoryId>
+        <set-ids>s6</set-ids>
+        <picture>ЗАМЕНИТЬ_НА_ССЫЛКУ_НА_ФОТО_6</picture>
+        <description>Замена щёток двигателя стиральной машины.</description>
+        <param name="Рейтинг">4.6</param>
+        <param name="Число отзывов">11</param>
+        <param name="Годы опыта">0</param>
+        <param name="Регион">Москва и Московская область</param>
+        <param name="Конверсия">0</param>
+        <param name="Ссылка на телефон">ЗАМЕНИТЬ_НА_ССЫЛКУ_НА_ТЕЛЕФОН</param>
+        <param name="Исполнитель проверен">false</param>
+        <param name="Организация">true</param>
+        <param name="Выполняется удаленно">false</param>
+        <param name="Выполняется по адресу исполнителя">false</param>
+        <param name="Выполняется по адресу заказчика">true</param>
+        <param name="Бригада">false</param>
+      </offer>
+
+      <offer id="7" available="true">
+        <name>Сан Саныч Стиралкин</name>
+        <url>ЗАМЕНИТЬ_НА_УНИКАЛЬНЫЙ_URL_ПРЕДЛОЖЕНИЯ_7</url>
+        <price>630</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>114</categoryId>
+        <set-ids>s7</set-ids>
+        <picture>ЗАМЕНИТЬ_НА_ССЫЛКУ_НА_ФОТО_7</picture>
+        <description>Замена датчика уровня воды стиральной машины.</description>
+        <param name="Рейтинг">4.6</param>
+        <param name="Число отзывов">11</param>
+        <param name="Годы опыта">0</param>
+        <param name="Регион">Москва и Московская область</param>
+        <param name="Конверсия">0</param>
+        <param name="Ссылка на телефон">ЗАМЕНИТЬ_НА_ССЫЛКУ_НА_ТЕЛЕФОН</param>
+        <param name="Исполнитель проверен">false</param>
+        <param name="Организация">true</param>
+        <param name="Выполняется удаленно">false</param>
+        <param name="Выполняется по адресу исполнителя">false</param>
+        <param name="Выполняется по адресу заказчика">true</param>
+        <param name="Бригада">false</param>
+      </offer>
+
+      <offer id="8" available="true">
+        <name>Сан Саныч Стиралкин</name>
+        <url>ЗАМЕНИТЬ_НА_УНИКАЛЬНЫЙ_URL_ПРЕДЛОЖЕНИЯ_8</url>
+        <price>860</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>114</categoryId>
+        <set-ids>s8</set-ids>
+        <picture>ЗАМЕНИТЬ_НА_ССЫЛКУ_НА_ФОТО_8</picture>
+        <description>Замена сливного шланга стиральной машины.</description>
+        <param name="Рейтинг">4.6</param>
+        <param name="Число отзывов">11</param>
+        <param name="Годы опыта">0</param>
+        <param name="Регион">Москва и Московская область</param>
+        <param name="Конверсия">0</param>
+        <param name="Ссылка на телефон">ЗАМЕНИТЬ_НА_ССЫЛКУ_НА_ТЕЛЕФОН</param>
+        <param name="Исполнитель проверен">false</param>
+        <param name="Организация">true</param>
+        <param name="Выполняется удаленно">false</param>
+        <param name="Выполняется по адресу исполнителя">false</param>
+        <param name="Выполняется по адресу заказчика">true</param>
+        <param name="Бригада">false</param>
+      </offer>
+
+      <offer id="9" available="true">
+        <name>Сан Саныч Стиралкин</name>
+        <url>ЗАМЕНИТЬ_НА_УНИКАЛЬНЫЙ_URL_ПРЕДЛОЖЕНИЯ_9</url>
+        <price>530</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>114</categoryId>
+        <set-ids>s9</set-ids>
+        <picture>ЗАМЕНИТЬ_НА_ССЫЛКУ_НА_ФОТО_9</picture>
+        <description>Замена помпы стиральной машины.</description>
+        <param name="Рейтинг">4.6</param>
+        <param name="Число отзывов">11</param>
+        <param name="Годы опыта">0</param>
+        <param name="Регион">Москва и Московская область</param>
+        <param name="Конверсия">0</param>
+        <param name="Ссылка на телефон">ЗАМЕНИТЬ_НА_ССЫЛКУ_НА_ТЕЛЕФОН</param>
+        <param name="Исполнитель проверен">false</param>
+        <param name="Организация">true</param>
+        <param name="Выполняется удаленно">false</param>
+        <param name="Выполняется по адресу исполнителя">false</param>
+        <param name="Выполняется по адресу заказчика">true</param>
+        <param name="Бригада">false</param>
+      </offer>
+
+      <offer id="10" available="true">
+        <name>Сан Саныч Стиралкин</name>
+        <url>ЗАМЕНИТЬ_НА_УНИКАЛЬНЫЙ_URL_ПРЕДЛОЖЕНИЯ_10</url>
+        <price>650</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>114</categoryId>
+        <set-ids>s10</set-ids>
+        <picture>ЗАМЕНИТЬ_НА_ССЫЛКУ_НА_ФОТО_10</picture>
+        <description>Замена температурного датчика стиральной машины.</description>
+        <param name="Рейтинг">4.6</param>
+        <param name="Число отзывов">11</param>
+        <param name="Годы опыта">0</param>
+        <param name="Регион">Москва и Московская область</param>
+        <param name="Конверсия">0</param>
+        <param name="Ссылка на телефон">ЗАМЕНИТЬ_НА_ССЫЛКУ_НА_ТЕЛЕФОН</param>
+        <param name="Исполнитель проверен">false</param>
+        <param name="Организация">true</param>
+        <param name="Выполняется удаленно">false</param>
+        <param name="Выполняется по адресу исполнителя">false</param>
+        <param name="Выполняется по адресу заказчика">true</param>
+        <param name="Бригада">false</param>
+      </offer>
+
+      <offer id="11" available="true">
+        <name>Сан Саныч Стиралкин</name>
+        <url>ЗАМЕНИТЬ_НА_УНИКАЛЬНЫЙ_URL_ПРЕДЛОЖЕНИЯ_11</url>
+        <price>650</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>114</categoryId>
+        <set-ids>s11</set-ids>
+        <picture>ЗАМЕНИТЬ_НА_ССЫЛКУ_НА_ФОТО_11</picture>
+        <description>Замена ТЭНа стиральной машины.</description>
+        <param name="Рейтинг">4.6</param>
+        <param name="Число отзывов">11</param>
+        <param name="Годы опыта">0</param>
+        <param name="Регион">Москва и Московская область</param>
+        <param name="Конверсия">0</param>
+        <param name="Ссылка на телефон">ЗАМЕНИТЬ_НА_ССЫЛКУ_НА_ТЕЛЕФОН</param>
+        <param name="Исполнитель проверен">false</param>
+        <param name="Организация">true</param>
+        <param name="Выполняется удаленно">false</param>
+        <param name="Выполняется по адресу исполнителя">false</param>
+        <param name="Выполняется по адресу заказчика">true</param>
+        <param name="Бригада">false</param>
+      </offer>
+
+      <offer id="12" available="true">
+        <name>Сан Саныч Стиралкин</name>
+        <url>ЗАМЕНИТЬ_НА_УНИКАЛЬНЫЙ_URL_ПРЕДЛОЖЕНИЯ_12</url>
+        <price>640</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>114</categoryId>
+        <set-ids>s12</set-ids>
+        <picture>ЗАМЕНИТЬ_НА_ССЫЛКУ_НА_ФОТО_12</picture>
+        <description>Замена устройства блокировки люка (УБЛ) стиральной машины.</description>
+        <param name="Рейтинг">4.6</param>
+        <param name="Число отзывов">11</param>
+        <param name="Годы опыта">0</param>
+        <param name="Регион">Москва и Московская область</param>
+        <param name="Конверсия">0</param>
+        <param name="Ссылка на телефон">ЗАМЕНИТЬ_НА_ССЫЛКУ_НА_ТЕЛЕФОН</param>
+        <param name="Исполнитель проверен">false</param>
+        <param name="Организация">true</param>
+        <param name="Выполняется удаленно">false</param>
+        <param name="Выполняется по адресу исполнителя">false</param>
+        <param name="Выполняется по адресу заказчика">true</param>
+        <param name="Бригада">false</param>
+      </offer>
+
+      <offer id="13" available="true">
+        <name>Сан Саныч Стиралкин</name>
+        <url>ЗАМЕНИТЬ_НА_УНИКАЛЬНЫЙ_URL_ПРЕДЛОЖЕНИЯ_13</url>
+        <price from="true">3000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>114</categoryId>
+        <set-ids>s13</set-ids>
+        <picture>ЗАМЕНИТЬ_НА_ССЫЛКУ_НА_ФОТО_13</picture>
+        <description>Замена амортизатора стиральной машины.</description>
+        <param name="Рейтинг">4.6</param>
+        <param name="Число отзывов">11</param>
+        <param name="Годы опыта">0</param>
+        <param name="Регион">Москва и Московская область</param>
+        <param name="Конверсия">0</param>
+        <param name="Ссылка на телефон">ЗАМЕНИТЬ_НА_ССЫЛКУ_НА_ТЕЛЕФОН</param>
+        <param name="Исполнитель проверен">false</param>
+        <param name="Организация">true</param>
+        <param name="Выполняется удаленно">false</param>
+        <param name="Выполняется по адресу исполнителя">false</param>
+        <param name="Выполняется по адресу заказчика">true</param>
+        <param name="Бригада">false</param>
+      </offer>
+
+      <offer id="14" available="true">
+        <name>Сан Саныч Стиралкин</name>
+        <url>ЗАМЕНИТЬ_НА_УНИКАЛЬНЫЙ_URL_ПРЕДЛОЖЕНИЯ_14</url>
+        <price from="true">500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>114</categoryId>
+        <set-ids>s14</set-ids>
+        <picture>ЗАМЕНИТЬ_НА_ССЫЛКУ_НА_ФОТО_14</picture>
+        <description>Замена аквастопа стиральной машины.</description>
+        <param name="Рейтинг">4.6</param>
+        <param name="Число отзывов">11</param>
+        <param name="Годы опыта">0</param>
+        <param name="Регион">Москва и Московская область</param>
+        <param name="Конверсия">0</param>
+        <param name="Ссылка на телефон">ЗАМЕНИТЬ_НА_ССЫЛКУ_НА_ТЕЛЕФОН</param>
+        <param name="Исполнитель проверен">false</param>
+        <param name="Организация">true</param>
+        <param name="Выполняется удаленно">false</param>
+        <param name="Выполняется по адресу исполнителя">false</param>
+        <param name="Выполняется по адресу заказчика">true</param>
+        <param name="Бригада">false</param>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
